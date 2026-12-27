@@ -1,0 +1,40 @@
+{
+  "name": "ПДД-Спринт — подготовка к экзамену по ПДД",
+  "short_name": "ПДД-Спринт",
+  "description": "Игровой тренажёр для подготовки к теоретическому экзамену по правилам дорожного движения РФ: короткие уроки, работа над ошибками и пробный экзамен на 20 вопросов.",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./index.html#/learn",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F7FAF8",
+  "theme_color": "#1FBF6B",
+  "categories": ["education"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

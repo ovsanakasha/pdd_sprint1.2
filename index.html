@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1fbf6b">
+  <meta name="description" content="ПДД-Спринт — игровой тренажёр для подготовки к теоретическому экзамену по правилам дорожного движения РФ. Уроки, пробный экзамен, работа над ошибками.">
+  <title>ПДД-Спринт — готовься к экзамену по ПДД играючи</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <!-- manifest.webmanifest подключается из js/app.js только при открытии по http(s) -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/session.css">
+  <link rel="stylesheet" href="css/profile.css">
+  <link rel="stylesheet" href="css/overlays.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <div id="app" class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Боковое меню"></aside>
+    <div class="app-content">
+      <header id="topbar" class="topbar"></header>
+      <main id="main" class="main" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <nav id="bottom-nav" class="bottom-nav" aria-label="Основная навигация"></nav>
+
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <div id="modal-root"></div>
+  <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+
+  <noscript>
+    <div class="noscript">Для работы приложения включите JavaScript в браузере.</div>
+  </noscript>
+
+  <script src="js/visuals.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/questions-1.js"></script>
+  <script src="js/questions-2.js"></script>
+  <script src="js/questions-3.js"></script>
+  <script src="js/questions-4.js"></script>
+  <script src="js/questions-5.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/exam.js"></script>
+  <script src="js/pages-home.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
